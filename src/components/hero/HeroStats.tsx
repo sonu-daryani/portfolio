@@ -1,7 +1,7 @@
 'use client'
 
 const STATS = [
-  { value: '4+', label: 'Years building' },
+  { value: '3', label: 'Years building' },
   { value: '15+', label: 'Production apps' },
   { value: '500+', label: 'DSA solved' },
   { value: '99', label: 'Lighthouse avg' },

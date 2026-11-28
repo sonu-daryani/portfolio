@@ -2,14 +2,14 @@ import type { Profile } from '../types/profile'
 
 export const profile: Profile = {
   name: 'Sonu Daryani',
-  title: 'Senior Frontend Engineer | Full Stack Developer | Frontend Lead',
+  title: 'Senior Software Engineer – Full Stack',
   tagline:
-    'Frontend-led full stack engineer building multi-tenant SaaS with Next.js, NestJS, and Azure',
+    'Full stack engineer building AI-powered SaaS and enterprise workflows with Next.js, NestJS, Python, and Azure',
   image: '/profile.jpeg',
   email: 'sonudaryani135@gmail.com',
   phone: '+91 8178323382',
-  location: 'Delhi NCR, India',
-  about: `Senior Frontend & Full Stack Engineer with around 3 years of experience building multi-tenant SaaS platforms with Next.js, TypeScript, and NestJS. Currently Frontend Lead at IntalentAI, where I own UI architecture for an AI-driven recruitment platform — including Sanya AI screening — and ship complex data, scheduling, and validation flows on Azure and AWS. I'm not an AI researcher: I build the product surface around AI features, and I'm actively levelling up in GenAI, system design, and cloud platforms. Open to Associate / SDE roles where I can own features end to end.`,
+  location: 'Delhi, India',
+  about: `Senior Software Engineer – Full Stack with around 3 years of experience building AI-powered SaaS platforms, enterprise workflows, and web applications with React, Next.js, TypeScript, Node.js, NestJS, Python, and Microsoft Azure. Currently at AINELABS AI working on enterprise projects for Zenon — including AI-agent workflows for EisnerAmper's financial statement review and investment price testing, built with Microsoft Foundry Agent and Azure Container Apps. Previously led frontend architecture for IntalentAI's AI recruitment platform and Sanya AI screening product. I build and orchestrate the product and agent layers around AI; I'm not an ML researcher, and I'm still levelling up in GenAI, system design, and cloud.`,
   availability: {
     baseLocation: 'Delhi NCR',
     localModes: ['Onsite', 'Hybrid', 'Remote'],
@@ -23,7 +23,7 @@ export const profile: Profile = {
     winity: 'https://winity.life',
   },
   skills: {
-    languages: ['JavaScript', 'TypeScript', 'SQL'],
+    languages: ['JavaScript', 'TypeScript', 'Python', 'SQL'],
     frameworks: [
       'React',
       'Next.js',
@@ -43,8 +43,17 @@ export const profile: Profile = {
       'MongoDB',
       'Prisma ORM',
     ],
+    ai: [
+      'Microsoft Foundry Agent',
+      'AI-agent orchestration',
+      'Claude',
+      'Document parsing',
+      'Validation workflows',
+      'Semantic analysis',
+    ],
     cloud: [
-      'Azure (AKS, Functions, Storage, Queue, Communication Services)',
+      'Azure Container Apps',
+      'Azure (AKS, Functions, Blob Storage, Queue, Communication Services)',
       'Microsoft Graph',
       'AWS (ECS, ElastiCache, EC2)',
       'Temporal',
@@ -59,21 +68,34 @@ export const profile: Profile = {
       'GitHub',
       'VS Code',
       'Cursor',
+      'Claude',
     ],
   },
   experience: [
     {
+      role: 'Senior Software Engineer – Full Stack',
+      company: 'AINELABS AI',
+      period: "Jun '26 – Present",
+      location: 'Client: Zenon',
+      points: [
+        'Working on enterprise projects for Zenon, including EisnerAmper and DoForms.',
+        'Building full-stack application capabilities and integrating frontend experiences with backend services.',
+        'Using AI-assisted development tools, including Claude, across AINELABS AI projects to accelerate development and improve engineering productivity.',
+        'Contributing to AI-powered enterprise workflows using Microsoft Foundry Agent and Azure-based infrastructure.',
+      ],
+    },
+    {
       role: 'Senior Software Engineer (Frontend Lead)',
       company: 'IntalentAI',
-      period: "Jan '26 – Present",
+      period: "Jan '26 – Feb '26",
       location: 'Remote',
       website: 'https://intalent.ai/',
       previewImage: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fintalent.ai%2F?w=1200',
       points: [
-        'Lead frontend architecture for an AI-powered recruitment platform built on Next.js, including the Sanya AI screening product.',
-        'Built resume parsing workflows, validation pipelines, and scheduling systems orchestrated with Temporal.',
-        'Collaborate with the Python ML team to embed candidate-matching models into hiring flows on the product surface.',
-        'Designed multi-tenant frontend with RBAC and JWT auth, integrated with Azure Functions, Storage, Queue, Communication Services, and Microsoft Graph.',
+        'Led frontend architecture for an AI-powered recruitment platform built on Next.js, including the Sanya AI product.',
+        'Built resume parsing, validation pipelines, and scheduling workflows with Temporal.',
+        'Collaborated with the Python ML team to integrate candidate-matching models into hiring workflows.',
+        'Designed secure multi-tenant frontend experiences with RBAC and JWT auth, integrating Azure Functions, Storage, Queue, Azure Communication Services, and Microsoft Graph.',
       ],
     },
     {
@@ -84,10 +106,10 @@ export const profile: Profile = {
       website: 'https://crownstack.com/',
       previewImage: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fcrownstack.com%2F?w=1200',
       points: [
-        'Built Next.js applications integrated with NestJS microservices.',
-        'Developed complex UI systems including faceted search and scheduling modules.',
-        'Integrated Microsoft Graph APIs, Azure services, and authentication systems.',
-        'Improved development velocity by adopting AI-assisted coding tools across the team.',
+        'Developed Next.js applications integrated with NestJS microservices.',
+        'Created complex UI systems, including faceted search and scheduling modules.',
+        'Integrated Microsoft Graph APIs and Azure services for authentication and data synchronization.',
+        'Improved development velocity using AI-assisted coding tools.',
         'Collaborated across product, design, and QA on IntalentAI, UnlockLife, LX Medical, and Quicklabs.',
       ],
     },
@@ -107,14 +129,49 @@ export const profile: Profile = {
   ],
   projects: [
     {
+      name: 'EisnerAmper – FSR AI Agents',
+      description:
+        'Financial Statement Review AI agents — document parsing, figure validation, and semantic analysis orchestrated with Microsoft Foundry Agent on Azure Container Apps.',
+      detailedDescription:
+        'FSR (Financial Statement Review) is an AI-agent solution for EisnerAmper, delivered through the Zenon client engagement at AINELABS AI. The agents automate financial statement review workflows. I helped design the agent-based workflow, which covers document parsing, figure validation, and semantic analysis, and I contribute to the Python backend-for-frontend and the agent orchestration running on Azure Container Apps, with a Vite frontend.',
+      tech: ['Microsoft Foundry Agent', 'Python', 'Azure Container Apps', 'Vite', 'Azure'],
+      link: 'https://www.eisneramper.com/',
+      date: 'Jun 2026',
+      previewImage:
+        'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.eisneramper.com%2F?w=1200',
+    },
+    {
+      name: 'EisnerAmper – IPT AI Agents',
+      description:
+        'Investment Price Testing AI agents — Foundry Agent orchestration that coordinates analysis and validation steps within an Azure-based architecture.',
+      detailedDescription:
+        'IPT (Investment Price Testing) is an AI-agent solution for EisnerAmper, delivered through the Zenon client engagement at AINELABS AI. I build AI-agent workflows that automate investment price testing and related review activities, using Microsoft Foundry Agent orchestration to coordinate analysis and validation steps in Python services on Azure Container Apps.',
+      tech: ['Microsoft Foundry Agent', 'Python', 'Azure Container Apps', 'Azure'],
+      link: 'https://www.eisneramper.com/',
+      date: 'Jun 2026',
+      previewImage:
+        'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.eisneramper.com%2F?w=1200',
+    },
+    {
+      name: 'Zenon – DoForms',
+      description:
+        'Enterprise application work on DoForms as part of the Zenon client engagement — full-stack development with Next.js, React, and TypeScript.',
+      detailedDescription:
+        'DoForms is an enterprise application I work on through the Zenon client engagement at AINELABS AI. My contributions are full-stack application development with Next.js, React, TypeScript, and API integrations.',
+      tech: ['Next.js', 'React', 'TypeScript', 'APIs'],
+      link: 'https://www.doforms.com/',
+      date: 'Jun 2026',
+      previewImage: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.doforms.com%2F?w=1200',
+    },
+    {
       name: 'Sanya AI (within IntalentAI)',
       description:
         'Standalone AI screening & interview product inside the IntalentAI hiring platform. Owns parsing, validation, and scheduling on Temporal with custom video review on Azure.',
       detailedDescription:
-        'Sanya AI is the AI screening and interview product built into the IntalentAI hiring platform. I lead the frontend for it: a multi-tenant Next.js app where recruiters configure screening flows, candidates take async video interviews, and reviewers go through a custom HLS player. Parsing, validation, and scheduling are orchestrated with Temporal, and recordings live on Azure Storage with HLS/m3u8 playback. The work is heavy on careful UI for stateful flows, RBAC, and reliable handoffs to the Python ML services that score candidates.',
+        'Sanya AI is the AI screening and interview product built into the IntalentAI hiring platform. I led the frontend for it: a multi-tenant Next.js app where recruiters configure screening flows, candidates take async video interviews, and reviewers go through a custom HLS player. I implemented interview video capture, storage on Azure, HLS streaming, and the review player. Parsing, validation, and scheduling are orchestrated with Temporal, and candidate-matching ML models from the Python team are integrated into the interview flow.',
       tech: ['Next.js', 'TypeScript', 'Python', 'Temporal', 'PostgreSQL', 'Azure'],
       link: 'https://intalent.ai/',
-      date: 'Jun 2026',
+      date: 'Jan 2026',
       previewImage: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fintalent.ai%2F?w=1200',
     },
     {
@@ -122,7 +179,7 @@ export const profile: Profile = {
       description:
         'Multi-tenant Next.js recruitment platform — RBAC, faceted JSONB search, scheduling, dynamic pricing, and Azure Queue / Microsoft Graph integrations.',
       detailedDescription:
-        'IntalentAI is the broader hiring platform Sanya AI sits inside. I lead frontend architecture for it — multi-tenant Next.js with strict RBAC, JWT auth, and pixel-perfect UI for recruiter and candidate flows. The work covers faceted search over PostgreSQL JSONB, scheduling and dynamic pricing modules, and integrations with Azure Functions, Queue, and Microsoft Graph to keep automation pipelines and calendars in sync.',
+        'IntalentAI is the broader hiring platform Sanya AI sits inside. I led frontend architecture for it — multi-tenant Next.js with strict RBAC, JWT auth, and pixel-perfect UI for recruiter and candidate flows. The work covers faceted search over PostgreSQL JSONB, scheduling and dynamic pricing modules, and integrations with Azure Functions, Queue, and Microsoft Graph to keep automation pipelines and calendars in sync.',
       tech: ['Next.js', 'TypeScript', 'Node.js', 'PostgreSQL', 'Prisma', 'Azure'],
       link: 'https://intalent.ai/',
       date: 'Jun 2025',
@@ -213,9 +270,9 @@ export const profile: Profile = {
   ],
   achievements: [
     'Published npm library hls-react-player (React HLS/DASH/MP4 player, ~1K weekly downloads)',
-    'Rockstar Rookie Award – Crownstack',
-    'Best Content Award – Crownstack',
-    'Project Hero Award – Crownstack',
+    'Rockstar Rookie Award – Crownstack (2025)',
+    'Best Content Award – Crownstack (2025)',
+    'Project Hero Award – Crownstack (2025)',
     '500+ DSA problems solved (LeetCode, GfG)',
     'Secretary – Forum of Chemical Engineering, BIET Jhansi',
     'Head of Design – Drone Learners Club',
@@ -224,13 +281,13 @@ export const profile: Profile = {
   education: {
     degree: 'B.Tech – Chemical Engineering',
     institute: 'Bundelkhand Institute of Engineering and Technology, Jhansi',
-    period: '2018 – 2022',
+    period: 'Jul 2018 – May 2022',
   },
-  certification: 'Full Stack Web Development – AccioJob',
+  certification: 'Full Stack Web Development Course – AccioJob (Sep 2022 – Jan 2023)',
   learning: [
     {
       area: 'Generative AI',
-      detail: 'LLM app patterns, RAG, prompt design, evals — currently going deep on production GenAI workflows.',
+      detail: 'Agent orchestration, RAG, prompt design, evals — going deeper on production AI-agent workflows beyond day-to-day Foundry Agent work.',
     },
     {
       area: 'System Design',

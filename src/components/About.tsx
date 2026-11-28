@@ -20,6 +20,7 @@ const SKILL_GROUPS: SkillGroup[] = [
   { label: 'Languages', key: 'languages', icon: 'Code', caption: 'Type-safe, modern syntax' },
   { label: 'Frontend', key: 'frameworks', icon: 'Layers', caption: 'React · Next.js · UI systems' },
   { label: 'Backend & Data', key: 'backend', icon: 'Database', caption: 'NestJS · GraphQL · SQL' },
+  { label: 'AI & Agents', key: 'ai', icon: 'Brain', caption: 'Foundry Agent · orchestration' },
   { label: 'Cloud & DevOps', key: 'cloud', icon: 'Cloud', caption: 'Azure-first, AWS-aware' },
   { label: 'Testing & DX', key: 'tools', icon: 'Wrench', caption: 'Quality, build & day-to-day kit' },
 ]
@@ -42,8 +43,8 @@ const FOCUS_AREAS = [
   },
   {
     icon: 'Branch' as IconName,
-    title: 'Frontend lead',
-    desc: 'Own delivery timelines, mentor juniors, and partner closely with product, design, and ML teams.',
+    title: 'AI-agent workflows',
+    desc: 'Microsoft Foundry Agent orchestration for document parsing, validation, and semantic analysis on Azure Container Apps.',
   },
 ]
 
@@ -58,7 +59,7 @@ export default function About({ profile }: AboutProps) {
           </span>
         </div>
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-theme tracking-tight mb-3">
-          Frontend-led engineer shipping{' '}
+          Full stack engineer shipping{' '}
           <span className="text-accent-light">AI-powered SaaS</span>.
         </h2>
         <p className="text-theme-muted max-w-3xl leading-relaxed mb-10 sm:mb-12 text-base sm:text-lg">

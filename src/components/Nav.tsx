@@ -30,7 +30,7 @@ export default function Nav({ menuOpen, setMenuOpen, sections }: NavProps) {
           <span className="hidden sm:flex flex-col leading-tight">
             <span className="text-sm">Sonu Daryani</span>
             <span className="text-[10px] uppercase tracking-[0.2em] text-theme-muted font-mono">
-              Frontend · Full Stack
+              Full Stack · AI
             </span>
           </span>
           <span className="sm:hidden text-base">SD</span>

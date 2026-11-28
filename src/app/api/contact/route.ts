@@ -158,7 +158,7 @@ export async function POST(req: NextRequest) {
     ``,
     `Talk soon,`,
     `Sonu Daryani`,
-    `Senior Full Stack & Frontend Lead · Delhi NCR`,
+    `Senior Software Engineer – Full Stack · Delhi, India`,
   ].join('\n')
   const replyHtml = `
     <div style="font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6;color:#1e293b;max-width:560px">
@@ -177,7 +177,7 @@ export async function POST(req: NextRequest) {
         <li><a href="${profile.links.github}" style="color:#7c3aed">Check out my GitHub</a></li>
       </ul>
       <p style="margin:0">Talk soon,<br/><b>Sonu Daryani</b></p>
-      <p style="margin:4px 0 0;font-size:12px;color:#64748b">Senior Full Stack &amp; Frontend Lead · Delhi NCR</p>
+      <p style="margin:4px 0 0;font-size:12px;color:#64748b">Senior Software Engineer – Full Stack · Delhi, India</p>
       <hr style="margin:22px 0;border:none;border-top:1px solid #e2e8f0" />
       <p style="margin:0;font-size:11px;color:#94a3b8;font-family:ui-monospace,SFMono-Regular,Menlo,monospace">
         This is an automated reply confirming receipt. I read every message and will respond from this address personally.

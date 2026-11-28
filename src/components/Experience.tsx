@@ -24,8 +24,8 @@ export default function Experience({ profile }: ExperienceProps) {
         Experience.<span className="text-accent-light">timeline()</span>
       </h2>
       <p className="text-theme-muted text-base sm:text-lg mb-10 max-w-2xl">
-        Roughly three years of frontend-led full stack work — from React UI delivery to leading
-        frontend architecture for an AI-powered recruitment platform.
+        Roughly three years of full stack work — from Next.js and NestJS product delivery to
+        leading frontend for an AI recruitment platform and building AI-agent workflows on Azure.
       </p>
 
       <ol className="timeline space-y-6 sm:space-y-8" role="list">

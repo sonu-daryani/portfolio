@@ -5,21 +5,21 @@ import Shell from '../components/Shell'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Sonu Daryani | Senior Frontend & Full Stack Engineer',
+  title: 'Sonu Daryani | Senior Software Engineer – Full Stack',
   description:
-    'Sonu Daryani — Senior Frontend Engineer / Full Stack Developer / Frontend Lead. Next.js, TypeScript, NestJS, Azure. Multi-tenant SaaS with AI features. Based in Delhi NCR.',
+    'Sonu Daryani — Senior Software Engineer, Full Stack. React, Next.js, TypeScript, NestJS, Python, Azure. AI-powered SaaS and AI-agent workflows with Microsoft Foundry Agent. Based in Delhi, India.',
   metadataBase: new URL('https://sonudaryani.dev'),
   openGraph: {
-    title: 'Sonu Daryani | Senior Frontend & Full Stack Engineer',
+    title: 'Sonu Daryani | Senior Software Engineer – Full Stack',
     description:
-      'Frontend-led full stack engineer. Next.js, TypeScript, NestJS, Azure. Lead frontend on an AI recruitment platform; growing in GenAI, system design, cloud.',
+      'Full stack engineer. Next.js, TypeScript, NestJS, Python, Azure. Builds AI-powered SaaS and AI-agent workflows for enterprise clients.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sonu Daryani | Senior Frontend & Full Stack Engineer',
+    title: 'Sonu Daryani | Senior Software Engineer – Full Stack',
     description:
-      'Frontend-led full stack engineer building multi-tenant SaaS with Next.js, NestJS, Azure.',
+      'Full stack engineer building AI-powered SaaS and enterprise workflows with Next.js, NestJS, Python, Azure.',
   },
 }
 

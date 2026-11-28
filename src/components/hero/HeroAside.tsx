@@ -10,10 +10,10 @@ interface HeroAsideProps {
 
 const TERMINAL_SCRIPT = [
   { prompt: '$', output: 'whoami', tone: 'theme' as const },
-  { output: 'sonu_daryani — senior frontend / full stack', tone: 'accent' as const },
+  { output: 'sonu_daryani — senior software engineer / full stack', tone: 'accent' as const },
   { prompt: '$', output: 'cat focus.json', tone: 'theme' as const },
   {
-    output: '["Next.js", "NestJS", "multi-tenant SaaS", "Azure"]',
+    output: '["Next.js", "NestJS", "Python", "AI agents", "Azure"]',
     tone: 'muted' as const,
   },
   { prompt: '$', output: 'cat learning.json', tone: 'theme' as const },

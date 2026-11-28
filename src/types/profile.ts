@@ -10,6 +10,7 @@ export interface ProfileSkills {
   languages: string[]
   frameworks: string[]
   backend: string[]
+  ai: string[]
   cloud: string[]
   tools: string[]
 }
