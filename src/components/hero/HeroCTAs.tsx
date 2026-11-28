@@ -48,14 +48,14 @@ export default function HeroCTAs({ github, linkedin }: HeroCTAsProps) {
       </Button>
       <Button
         as="a"
-        href="/sonu-daryani-cv.pdf"
-        download="Sonu_Daryani_CV.pdf"
+        href="/Sonu_Daryani_Resume.pdf"
+        download="Sonu_Daryani_Resume.pdf"
         variant="secondary"
         size="lg"
         liquid
       >
         <span className="inline-flex items-center gap-2">
-          <Icon.Download size={16} /> Download CV
+          <Icon.Download size={16} /> Download resume
         </span>
       </Button>
     </div>

@@ -266,11 +266,11 @@ export default function Contact({ profile }: ContactProps) {
           </Button>
           <Button
             as="a"
-            href="/sonu-daryani-cv.pdf"
-            download="Sonu_Daryani_CV.pdf"
+            href="/Sonu_Daryani_Resume.pdf"
+            download="Sonu_Daryani_Resume.pdf"
             variant="ghost"
             size="sm"
-            aria-label="Download CV"
+            aria-label="Download resume"
           >
             <span className="inline-flex items-center gap-2">
               <Icon.Download size={14} /> CV
