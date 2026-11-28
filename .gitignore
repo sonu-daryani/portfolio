@@ -49,3 +49,6 @@ pnpm-debug.log*
 
 # Optional
 *.pdf
+
+# Public resume (served by the site)
+!public/Sonu_Daryani_Resume.pdf
