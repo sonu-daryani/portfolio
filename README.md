@@ -1,4 +1,25 @@
-# Sonu Daryani – AI Full Stack Portfolio
+# Sonu Daryani portfolio
+
+Multi-page portfolio with a 3D background and an AI chat assistant that answers from my profile data.
+
+**Live demo: [sonu-daryani-portfolio.vercel.app](https://sonu-daryani-portfolio.vercel.app/)**
+
+[![Tour of Sonu Daryani portfolio](docs/screenshots/tour.gif)](https://sonu-daryani-portfolio.vercel.app/)
+
+| Desktop | Mobile |
+| --- | --- |
+| ![Desktop](docs/screenshots/desktop.png) | <img src="docs/screenshots/mobile.png" width="220" alt="Mobile"> |
+
+**Stack:** Next.js · TypeScript · Three.js · Framer Motion · Tailwind CSS
+
+## What it does
+
+- Pages: home, about, experience, projects, contact
+- AI chat grounded in profile data, streamed from an OpenAI-compatible or Ollama API
+- Light and dark theme without a flash on first paint
+- Contact form that sends two emails over SMTP
+
+## Details
 
 A multi-page, AI-driven portfolio built with **Next.js (App Router)**, **TypeScript**, **Three.js** (@react-three/fiber), **Framer Motion**, and **Tailwind CSS**. Includes a built-in AI chatbot (**SonuBot**) that runs on **Ollama Cloud** and is grounded in the real profile data.
 
